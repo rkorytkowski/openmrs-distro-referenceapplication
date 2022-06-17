@@ -1,0 +1,4 @@
+**/target/
+**/distro/
+**/.DS_Store
+docker/
