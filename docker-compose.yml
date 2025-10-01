@@ -27,6 +27,8 @@ services:
   backend:
     image: openmrs/openmrs-reference-application-3-backend:${TAG:-qa}
     restart: "unless-stopped"
+    ports:
+      - 10001:10001
     depends_on:
       - db
     environment:
